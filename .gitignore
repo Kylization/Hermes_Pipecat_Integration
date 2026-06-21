@@ -1,0 +1,9 @@
+.DS_Store
+.env
+__pycache__/
+*.pyc
+.venv/
+server/.env
+server/.venv/
+server/test_*.py
+server/.env
